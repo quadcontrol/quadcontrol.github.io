@@ -12,6 +12,13 @@ theme:
     - content.code.title               # Título nos blocos de código (```python title="..."```)
     - navigation.indexes               # Usa index.md como landing de cada seção
     - content.tabs.link
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.path
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - search.highlight
 
 markdown_extensions:
   - footnotes                          # Notas de rodapé com [^1]
@@ -28,8 +35,10 @@ markdown_extensions:
       generic: true                    # Gera spans para MathJax v3 (boa prática com Material)
   - pymdownx.keys                      # Render de teclas ⌘K com ++cmd+k++
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+    #   emoji_index: !!python/name:material.extensions.emoji.twemoji
+    #   emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
 
 extra_css:
   - assets/css/configure-colors.css    # Sobrescritos de cor (bom p/ palette custom)

@@ -1,12 +1,7 @@
 site_name: QuadControl                 # Nome exibido no header e usado em meta tags
 
-plugins:
-  - social:
-      cards_layout_options:
-        background_color: "#333333"
-
 theme:
-  name: material
+  variant: modern
   logo: images/logo.svg                # Logo no topo (ideal em PNG/SVG com fundo transparente)
   favicon: images/logo_black.svg       # Ícone da aba (ideal 32×32 ou SVG quadrado)
   # custom_dir: overrides 

@@ -71,7 +71,7 @@ While the drag coefficient increases monotonically with $\alpha$, the lift coeff
 
     To consolidate these concepts, consider a fixed-wing drone (flying wing) using Clark Y airfoils, flying in level cruise with the following parameters:
 
-    ![](images/fixed_wind_drone.svg){: width=30% style="display: block; margin: auto;" align=right } 
+    <!-- ![](images/fixed_wind_drone.svg){: width=30% style="display: block; margin: auto;" align=right }  -->
 
     - Mass: $m = 40~\text{g}$  
     - Length: $l = 10~\text{cm}$  
@@ -87,7 +87,7 @@ While the drag coefficient increases monotonically with $\alpha$, the lift coeff
 
     ??? info "a) Draw the free-body diagram of the forces acting on the drone."
 
-        ![](images/fixed_wind_drone_fbl.svg){: width=50% style="display: block; margin: auto;" }
+        <!-- ![](images/fixed_wind_drone_fbl.svg){: width=50% style="display: block; margin: auto;" } -->
 
     ??? info "b) Compute the total wing area assuming the body is triangular."
 

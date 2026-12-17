@@ -177,7 +177,7 @@ This formulation is commonly used because it is more natural to describe velocit
 
     Derive the kinematic equations, that is, the time derivatives of the positions (${\color{var(--c1)}y}$, ${\color{var(--c1)}z}$, and ${\color{var(--c1)}\phi}$) in terms of the system states.
 
-    Hint: Recall the rotation matrices [introduced](../fundamentals/coordinate_systems.md) before and note that the ${\color{var(--c1)}x}$ and ${\color{var(--c3)}x\,'}$ axes are aligned.
+    Hint: Recall the rotation matrices [introduced](../fundamentals/reference_frames.md) before and note that the ${\color{var(--c1)}x}$ and ${\color{var(--c3)}x\,'}$ axes are aligned.
 
     ??? info "a) Express ${\color{var(--c1)}\dot{y}}$ in terms of the system states."
         $$

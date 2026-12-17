@@ -59,7 +59,7 @@ void attitudeController()
 }
 ```
 
-Para projetar um controlador, precisamos de um modelo da planta que será controlada. Já [vimos](../../../modeling/3d_model.md) que a dinâmica linearizada de um quadricóptero pode ser representada pelo diagrama de blocos abaixo:
+Para projetar um controlador, precisamos de um modelo da planta que será controlada. Já vimos que a dinâmica linearizada de um quadricóptero pode ser representada pelo diagrama de blocos abaixo:
     
 ![Commando Based Flight Control](../../../modeling/images/3d_plant.svg){: width=100% style="display: block; margin: auto;" }
 
@@ -618,7 +618,7 @@ Isso reduz o sistema a ser controlado a um integrador duplo. Vamos detalhar trê
     }
     ```  
 
-Note que, ao invés de realimentar os ângulos e velocidades angulares reais, você está realimentando os ângulos e velocidades angulares estimados. Ou seja, você está supondo que o estimador de atitude desenvolvido [anteriormente](../estimator/attitude_estimator.md) é perfeito. Isso é chamado de "observed-based control" e é um método muito típico para estruturar sistemas de controle.      
+Note que, ao invés de realimentar os ângulos e velocidades angulares reais, você está realimentando os ângulos e velocidades angulares estimados. Ou seja, você está supondo que o estimador de atitude desenvolvido anteriormente é perfeito. Isso é chamado de "observed-based control" e é um método muito típico para estruturar sistemas de controle.      
 
 ---
 
